@@ -1,0 +1,31 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "jsx": "react-jsx",
+    "strict": true,
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "resolveJsonModule": true,
+    "allowImportingTsExtensions": true,
+    "noEmit": true,
+    "types": ["node", "vite/client"],
+    "paths": {
+      "@exitpulse/shared": ["./packages/shared/src/index.ts"],
+      "@exitpulse/sdk": ["./packages/sdk/src/index.ts"]
+    }
+  },
+  "include": [
+    "apps/web/src",
+    "apps/web/vite.config.ts",
+    "packages/shared/src",
+    "packages/sdk/src",
+    "packages/sdk/examples",
+    "tools",
+    "tests",
+    "vitest.config.ts",
+    "playwright.config.ts"
+  ]
+}

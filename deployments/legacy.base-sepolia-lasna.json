@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "deploymentId": "legacy-9168c15b",
+  "mode": "LEGACY_4626",
+  "environment": "testnet",
+  "base": {
+    "chainId": 84532,
+    "asset": "0x2ea4e28b63f6de5ed58724e2778e37f9535b03c6",
+    "sourceVault": "0xc3d52e60ad6a6e7d8bba5edefd7385ca3d707a9a",
+    "pool": "0xefeecb2e0e0fe0e211a72adc74be18a774b5b248",
+    "target": "0x9168c15bada07612e5f795cc0676e102fd15284c",
+    "signalAdapter": "0x42dbedff8b32804ce6ffad33fbce2c9cf152ebe4",
+    "executor": "0xc1d2462b0b94a672be2966dde06d69a18ab3131d",
+    "callbackProxy": "0x476F44b11F5C942c58f4c8E3d0300E5710743585",
+    "deploymentBlock": "60392896"
+  },
+  "lasna": {
+    "chainId": 5318007,
+    "system": "0x8888888888888888888888888888888888888888",
+    "engine": "0x40a201507aa0700ac9f9f3ed21504d89da53fc95",
+    "deploymentBlock": "8647700"
+  },
+  "parameters": {
+    "assetDecimals": 6,
+    "shareDecimals": 6,
+    "requestLotShares": "1000000",
+    "minAssetPerShareRay": "1000000000000000000000000000",
+    "maxSharesPerCallback": "1000000000"
+  },
+  "callbackGasBudget": "1000000",
+  "guardianAddress": "0x54812efcB8633224EdC32a268A7D580E0aBfB9Ae",
+  "demo": {
+    "driver": "0x3f37e81e4459beed0f591a4c7f3614a29dcf1db1",
+    "alice": "0xbcee74199a95f16efc010e985cd8de2ee64346fb",
+    "bob": "0x09b3fe71cb1528be008ac7dec474faf6e868cb86",
+    "owner": "0x54812efcB8633224EdC32a268A7D580E0aBfB9Ae"
+  },
+  "evidence": {
+    "codeHashes": {
+      "asset": "0xaf77e75230cc7c139da4147893835e891f0ee9b08426a0ab4e94f1b11e5413b5",
+      "pool": "0xa9ec061c278d6731f101b0a8dc0c85d3229b16631c835307df066f8cab17c733",
+      "source": "0xaeb4f1d13882d5ed84ca83a502a33ca41db6dbe450e435ebf5ae2f4fe5ed512d",
+      "queue": "0x64b032d604aca5830ea17721dfaa569e2181eb6951fa0c2bcd552a23bd59d77a",
+      "signal": "0xf3139c0730ea6bec8039e97273f5aa11da32a019e830b58b127354cdf838366d",
+      "engine": "0x6d177dc878fb623739b8647910f9b45589569f14f755483899434224ef946983",
+      "executor": "0x9bf405a311b60c9b83f85199d92d2cd3023a4f8356320ac0e5895d3f11cd0864",
+      "demoDriver": "0xb2eb0409f93b8f0c1d7300822f823e1a1a3e8fe532d2e32c6c1d3dd541891c61"
+    }
+  },
+  "verificationStatus": "live_demo_verified"
+}

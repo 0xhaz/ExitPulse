@@ -1,0 +1,54 @@
+{
+  "dependencies": {
+    "checkedAtBlock": "60341809",
+    "checkedAtBlockHash": "0xa884f39ae226510f7ad6c63af01499ef922755750303045f92a9bea9f3816cff",
+    "delegates": [
+      {
+        "address": "0x49e4ac6954e39c006b0a31955a26a9655c7ce059",
+        "codeHash": "0x58346a43df5dfbbb297192e5cebf1617cdef9eade8463ae8896d481819649858"
+      }
+    ],
+    "dispatchSlots": [
+      {
+        "slot": "0x360894a13ba1a3210667c828492db98dca3e2076cc3735a920a3ca505d382bbc",
+        "value": "0x00000000000000000000000049e4ac6954e39c006b0a31955a26a9655c7ce059"
+      }
+    ],
+    "binding": "storage_slots"
+  },
+  "sourceBytecodeHashes": {
+    "ExitPulseQueue4626": "0x76db649e625e98fbdfae6fe5f4e419d527de3ded7a8318e0903d4573ebc878dd",
+    "SettlementExecutor": "0x947926a52818315990d44638689d5546aa0612530175b62dbe859c6f23b790cd",
+    "LiquiditySignalAdapter": "0x668a821e8f42aa5fb552053a9e5539d1a5b1e426c7e4b0f401b695ae59481549",
+    "LegacyVault4626Fixture": "0xc97a856a135f2f1e6c73680061a0a57f3d1c5286f0a7e0e61419a0b0eef4cb49",
+    "PricedSource": "0x0c116af66df4416cd2ae5ad487afd3e1e022f66540a259d4056709f56ea86f23",
+    "ExitPulseReactive": "0x462bcccc7a58de5d287a7d27e393c12eafcdff3373e1c29fbace0112c320d191"
+  },
+  "status": "base_proxy_fork_validated",
+  "checkedAt": "2026-11-18T08:23:51.900Z",
+  "callbackGas": "1000000",
+  "maxSharesPerCallback": "1000000000",
+  "shareDecimals": 6,
+  "maxControllersPerCohort": 8,
+  "maxActiveCohorts": 8,
+  "minimumForwardedHeadroomPercent": 30,
+  "proxy": "0x476F44b11F5C942c58f4c8E3d0300E5710743585",
+  "proxyCodeHash": "0xe9180319ff981b2d5933544a0ae074e451a6e82a7e1da45c1452539e15338f52",
+  "forkBlock": "60268388",
+  "forkBlockHash": "0x135d2387cd116092326994c4cc2eb5d5118b5aa18d143ed16cdfcbb1b3fdb49c",
+  "recordedCallbackTx": "0xaefa7359dbbb04148744672c47228e46ed7f44d66ea449fb38e542fda31e4061",
+  "recordedSelector": "0x8d1f0fa1",
+  "parameters": {
+    "extraGas": "80000",
+    "maxChargeGas": "50000",
+    "coefficientPer1000": "1100"
+  },
+  "matrixCallbacks": 17,
+  "sourceFixtures": [
+    "LegacyVault4626Fixture",
+    "PricedSource"
+  ],
+  "scope": "Pinned actual Base callback proxy bytecode on an isolated Anvil fork. No public broadcast or real Lasna execution gas claim.",
+  "evidenceDirectory": "evidence/proxy-gas-2026-11-18T08-23-43-229Z",
+  "recheckBeforeDeployment": true
+}

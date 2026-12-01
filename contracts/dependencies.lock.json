@@ -1,0 +1,12 @@
+{
+  "solidity": "0.8.29",
+  "evmTarget": "paris",
+  "optimizerRuns": 200,
+  "foundry": "1.5.1-stable",
+  "foundryCommit": "b0a9dd9ceda36f63e2326ce530c10e6916f4b8a2",
+  "dependencies": [
+    { "name": "openzeppelin-contracts", "repository": "https://github.com/OpenZeppelin/openzeppelin-contracts.git", "commit": "c64a1edb67b6e3f4a15cca8909c9482ad33a02b0", "release": "v5.4.0", "license": "MIT" },
+    { "name": "forge-std", "repository": "https://github.com/foundry-rs/forge-std.git", "commit": "77041d2ce690e692d6e03cc812b57d1ddaa4d505", "release": "v1.9.7", "license": "Apache-2.0 OR MIT" },
+    { "name": "reactive-lib-omni", "repository": "https://github.com/Reactive-Network/reactive-lib-omni.git", "commit": "3ade0dcf1d27e67e5783ef807e73a1b9e0c0cce8", "license": "Inspected sources declare SPDX UNLICENSED; redistribution terms require confirmation before public release." }
+  ]
+}

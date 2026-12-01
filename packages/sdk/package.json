@@ -1,0 +1,13 @@
+{
+  "name": "@exitpulse/sdk",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Testnet client for verified ExitPulse legacy ERC-4626 queues",
+  "exports": { ".": { "types": "./dist/index.d.ts", "import": "./dist/index.js" } },
+  "files": ["dist", "README.md", "examples"],
+  "sideEffects": false,
+  "peerDependencies": { "viem": "^2.58.0" },
+  "dependencies": { "zod": "4.6.7" },
+  "scripts": { "build": "node ../../tools/build-sdk.mjs" }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "@exitpulse/web", "private": true, "version": "0.1.0", "type": "module",
+  "scripts": { "dev": "vite --host 127.0.0.1", "build": "vite build" },
+  "dependencies": {
+    "@exitpulse/shared": "workspace:*", "@tanstack/react-query": "5.108.0", "lucide-react": "1.74.0",
+    "react": "19.3.1", "react-dom": "19.3.1", "viem": "2.58.0", "wagmi": "3.7.11", "zod": "4.6.7"
+  }
+}

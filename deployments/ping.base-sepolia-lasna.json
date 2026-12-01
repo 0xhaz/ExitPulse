@@ -1,0 +1,39 @@
+{
+  "kind": "omni-ping",
+  "manifestVersion": 1,
+  "status": "passed",
+  "guardianAddress": "0x54812efcB8633224EdC32a268A7D580E0aBfB9Ae",
+  "deployerAddress": "0x54812efcB8633224EdC32a268A7D580E0aBfB9Ae",
+  "base": {
+    "chainId": 84532,
+    "callbackProxy": "0x476F44b11F5C942c58f4c8E3d0300E5710743585",
+    "source": "0xcc48a4ab1f8d98d4e9d8dac3249fc296c1cb6d61",
+    "receiver": "0x871ed5ec16c887f2233daf2b1a253c1097b476a5"
+  },
+  "lasna": {
+    "chainId": 5318007,
+    "system": "0x8888888888888888888888888888888888888888",
+    "engine": "0x22e3fa91856f0a48879f425dcb442d2ef41e863d"
+  },
+  "callbackGas": "1500000",
+  "evidence": {
+    "sourceDeploymentTx": "0xf7b48f9457d787a72f65f63d9c62fa2fe7a79172520333fd23404fc210f85955",
+    "engineDeploymentTx": "0x7701f6676b6e71ff824d4884adbe80267a47f1701ed8c29673caf1cf838a14c6",
+    "receiverDeploymentTx": "0xb8b251b4ecb325a9ad33d2fc2f44c6546a60d5aac71fe76768962384c36f7996",
+    "activationTx": "0xbdbb7bf6d1a03deacb3e24e7433868737050367d6b2a18d91cdbfa0a55fc133d",
+    "sourcePingTx": "0xfc12b20826c42d860b84b76ebf90d1bce8739d0dd086caf260113b4d6b33f154",
+    "lasnaDispatchTx": "0x67a6a177f4f409af47a3b4be8c30691adf91ccd3f66349fadc3b03023161640e",
+    "baseCallbackTx": "0xaefa7359dbbb04148744672c47228e46ed7f44d66ea449fb38e542fda31e4061",
+    "challenge": "0x9750fb19cfedafd958b5d1b0a5109e2f6ed1d27265dd7b9d4d532d2643e77464",
+    "nonce": "1",
+    "engineFundingTx": "0x7d4e383ed696a54f0a78e7b0749ef5a0fdbd6de291f5c2354159b284ffdab080",
+    "receiverFundingTx": "0x55ac4830b776f2575991cfa69f29b5e64fa9e6c7dbc11c42e0bd13a38602b877"
+  },
+  "deploymentBlocks": {
+    "source": "60268212",
+    "engine": "8624132",
+    "receiver": "60268256"
+  },
+  "verifiedAt": "2026-11-18T04:19:11.074041+00:00",
+  "verificationBasis": "Canonical source/dispatch/callback receipts and receiver state. No latency SLA claimed."
+}

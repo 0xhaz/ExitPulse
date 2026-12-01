@@ -1,0 +1,50 @@
+name: ExitPulse checks
+on: [push, pull_request]
+jobs:
+  local-verification:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 9.12.2
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24.22.3
+          cache: pnpm
+      - uses: foundry-rs/foundry-toolchain@v1
+        with:
+          version: v1.5.1
+      - run: pnpm install --frozen-lockfile
+      - run: node tools/install-contract-deps.mjs
+      - run: pnpm contracts:build
+      - run: pnpm abi:export
+      - run: git diff --exit-code -- packages/shared/src/abi
+      - run: pnpm contracts:test
+        env:
+          FOUNDRY_PROFILE: ci
+      - run: pnpm typecheck
+      - run: pnpm test
+      - run: pnpm test:ping
+      - run: pnpm test:legacy
+      - name: Verify resumable deployment with a disposable encrypted wallet
+        run: pnpm test:legacy:e2e
+      - name: Verify independent Base and Lasna EVMs
+        run: pnpm local:dual
+      - run: pnpm build
+      - run: pnpm test:sdk-package
+      - run: pnpm exec playwright install --with-deps chromium --only-shell
+      - name: Start disposable local chain
+        run: anvil --chain-id 84532 --port 8545 --silent > /tmp/exitpulse-anvil.log 2>&1 &
+      - run: pnpm test:e2e
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: verification-failure
+          path: |
+            test-results/
+            contracts/cache/
+            evidence/dual-*/failure.json
+            evidence/dual-*/*-anvil.log
+            evidence/dual-*/relay.jsonl
+            evidence/dual-*/traces/
