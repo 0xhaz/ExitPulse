@@ -1,0 +1,15 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "vite",
+  "installCommand": "pnpm install --frozen-lockfile",
+  "buildCommand": "cp deployments/legacy.base-sepolia-lasna.json apps/web/public/deployment.json && pnpm build",
+  "outputDirectory": "apps/web/dist",
+  "rewrites": [
+    { "source": "/app", "destination": "/index.html" },
+    { "source": "/exits", "destination": "/index.html" },
+    { "source": "/operator", "destination": "/index.html" },
+    { "source": "/benchmarks", "destination": "/index.html" },
+    { "source": "/sdk", "destination": "/index.html" },
+    { "source": "/trace/:path*", "destination": "/index.html" }
+  ]
+}

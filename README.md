@@ -77,6 +77,23 @@ The app checks deployed bytecode and contract identities before enabling writes.
 
 Public RPCs are the defaults: `https://sepolia.base.org` and `https://lasna-rpc.rnk.dev/`. Optional frontend overrides are `VITE_BASE_RPC_URL` and `VITE_LASNA_RPC_URL`. Export them in your shell before running the app, or keep a local environment file under `apps/web`. All `.env*` files are excluded from Git. Frontend variables are public browser configuration; never put secrets in them.
 
+## Deploy the frontend to Vercel
+
+Import this repository with **Root Directory set to the repository root** (leave it empty or use `.`). The checked-in [vercel.json](vercel.json) selects Vite, builds the workspace and publishes **`apps/web/dist`**. A root-level `dist` directory is not produced.
+
+The configured build copies the public testnet manifest before building, so the hosted app connects to the existing Base Sepolia / Lasna deployment. It also generates the SDK downloads. Route rewrites let `/app`, `/exits`, `/operator`, `/benchmarks`, `/sdk` and `/trace/:commandId` load directly or after a refresh; static assets and the manifest retain their own paths.
+
+The two optional frontend environment variables are:
+
+```env
+VITE_BASE_RPC_URL=https://sepolia.base.org
+VITE_LASNA_RPC_URL=https://lasna-rpc.rnk.dev/
+```
+
+Apply overrides to the desired Production/Preview environments and redeploy after changes. Both values already have public defaults. Deployment-tool account settings and private keys are not needed in Vercel.
+
+For `STATIC_BUILD_NO_OUT_DIR`, check that Vercel uses the latest commit containing `vercel.json` and the repository root. Remove a stale `dist` Output Directory override, or set it to `apps/web/dist`, then redeploy.
+
 ## Public testnet deployment
 
 The [deployment manifest](deployments/legacy.base-sepolia-lasna.json) contains all contract addresses, deployment blocks and code hashes for `legacy-9168c15b`.
